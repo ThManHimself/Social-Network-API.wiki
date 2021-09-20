@@ -1,5 +1,9 @@
 Welcome to the Social-Network-API wiki!
 
+Project description page:
+https://courses.bootcampspot.com/courses/602/assignments/12641?module_item_id=202823
+
+
 **User Story:**
 
 AS A social media startup
